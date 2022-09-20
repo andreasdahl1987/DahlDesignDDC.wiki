@@ -34,13 +34,41 @@ In order to make the algorithms more memory- and processing friendly, they will 
 
 ![image](https://user-images.githubusercontent.com/40788634/191216527-024504bc-e566-44d3-bea8-28d1dfe44cff.png)
 
-The exemption being the rotary encoder on "funky" switches, which can be seperated, but still needs to be on the same row. Encoder blocks on row 2 are seperated, on row 5 next to eachother. Both are fine.
+- The rotary encoder on "funky" switches can be seperated, but still needs to be on the same row. Encoder blocks on row 2 are seperated, on row 5 next to eachother. Both are fine.
 
 ![image](https://user-images.githubusercontent.com/40788634/191217205-40ebc624-d074-4ecf-a8e6-daeaa2efaa36.png)
 
-For 7-way switches, the position+push buttons (light blue and purple) all need to be on the same row, taking up 5 slots. They **don't** need to be next to eachother or in any order. The encoder (orange) can be placed on a different row. This means that if you include a 7-way switch into your project, you'll need at least 5 columns.
+- For 7-way switches, the position+push buttons (light blue and purple) all need to be on the same row, taking up 5 slots. They **don't** need to be next to eachother or in any order. The encoder (orange) can be placed on a different row. This means that if you include a 7-way switch into your project, you'll need at least 5 columns.
 
 ![image](https://user-images.githubusercontent.com/40788634/191218912-43284af8-672b-4cc9-aefe-2ec046dae25d.png)
 
+- Unused spaces in the matrix is perfectly fine, but try to plan it so that you can use the smallest matrix possible - as this will take some load off the processor.
+
+## Assigning button numbers
+
+- Button numbers go from 0 to 127. **Button 0 in DDC is regarded as button 1 by Windows**, returned as B0 by SimHub. Button 23 in DDC is button 23 in Windows, etc. 
+- The following special buttons will not need a button number:
+  - Hybrid button
+  - DDButton
+  - Throttle Hold button
+
+- Any unused button/open slot in the matrix, can safely be assigned 0.
+- Buttons and toggles that uses a single block simply uses the number assigned to that block.
+- Encoders:
+  - An incremental encoder uses two button numbers (one for CW rotation, one for CCCW). You just need to write the first of these numbers in the first encoder block in the matrix (leftmost). 
+
+![image](https://user-images.githubusercontent.com/40788634/191233513-278b9395-3fc9-4564-b6a8-f66b5f787926.png)
+
+This 2-bit encoder will use button numbers 23 and 24, and the 4-bit encoder use button numbers 10 and 11. 
+
+  - If you use a switch function that gives the encoder a multi-position mode, the starting number of the multi position mode goes in the first block. If this function also includes an incremental mode, the starting number of the incremental mode goes into the second block.
+
+![image](https://user-images.githubusercontent.com/40788634/191234054-4e2c514d-a6e6-4b8d-a2be-9f9d150e7b80.png)
+
+This 2-bit encoder has been used in a function that has a 8-position mode and an incremental mode. It will then use button numbers 23-30 in the 8-position mode and button numbers 31 and 32 in the incremental mode. If the 4-bit encoder is set up the same way, it will use button numbers 10-17 for the 8-position mode and button numbers 10 and 11 in the incremental mode.
+
+  - For funky switch encoders, the same principle applies, just that the two blocks arent necessarily next to eachother. 
+
+  - Any encoder blocks that dont need a number in them must be assigned a 0. 
 
 
