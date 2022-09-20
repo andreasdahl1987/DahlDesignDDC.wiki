@@ -1,4 +1,4 @@
-### Matrix wiring
+# Matrix wiring
 
 With the exception of analog inputs, all switches can be wired in a matrix. This is a technique often
 used in keyboards, keypads and other devices with many buttons. The basic idea is wiring the buttons in
