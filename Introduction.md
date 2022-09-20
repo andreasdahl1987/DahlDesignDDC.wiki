@@ -12,3 +12,20 @@ As a dedicated user of [SimHub](https://github.com/SHWotever/SimHub), I've earli
  - Presets 
  - Communication with SimHub, so you'll get all relevant info from your controller avaliable as properties in the dashboard editor.
  - Full control over your own firmware.
+
+## Can I use it?
+
+There are hardware limitations to DDC. It requires you to use a microcontroller that is supported by the joystick library. When it comes to switches, encoders, hall sensors, potentiometers, etc., there are not limitations. If you cant find a function that makes your switch work - contant me and we'll improve on DDC together. 
+
+**Supported MCU:**
+- Atmel 32U4 (Pro Micro, Leonardo, Micro, Yùn, etc.)
+- Atmel SAM3X8E (Arduino Due or similar)
+- Atmel SAMD21* (Zero, MKR Zero, M0, SAMD21 Mini)
+- Atmel SAMD51* (Adafruit Metro M4)
+
+*These requires you to use a branch of the joystick library and roll back the code drivers for these boards. 
+
+I am looking into RP2040, not supported yet. There is an existing library for using this chip, but the API naming is different from the joystick library DDC uses - requires a re-write of the whole sketch. So it will be easier to rewrite the library's API naming. This will be done when there is a motivation to do so.
+
+The sketch also requires all your switches to be wired in a matrix. However, I'm working on finding a smooth solution to adding extra switches outside of the matrix, or simply using only non-matrix switches.
+
