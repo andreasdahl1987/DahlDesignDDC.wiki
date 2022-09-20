@@ -1,5 +1,3 @@
-### **DDC**
-
 Welcome this wiki page on DDC.
 
 This wiki replaces the .pdf manual I've had earlier, making it easier to post changes - as this project is always evolving. 
