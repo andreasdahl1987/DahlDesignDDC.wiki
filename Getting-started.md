@@ -9,7 +9,7 @@ matrix, allowing for 49 buttons. DDC can give a total of 128 button outputs.
 
 ## Planning the matrix
 
-I used a spreadsheet to plan the matrix for my steering wheel:
+I use a spreadsheet to plan the matrix for my steering wheel:
 
 ![image](https://user-images.githubusercontent.com/40788634/191211323-10875150-163a-4f0e-8592-d08bd703719c.png)
 
