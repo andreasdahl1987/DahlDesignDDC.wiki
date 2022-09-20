@@ -1,4 +1,4 @@
-## The idea
+## What it is
 
 Dahl Design Controller (DDC) is an arduino sketch that serves as a framework for creating a joystick controller. It uses [MHeironimus's joystick library](https://github.com/MHeironimus/ArduinoJoystickLibrary) to communicate with the computer, so DDC is responsible for all the algorithms and calculations between your button press and sending info to your computer. 
 
