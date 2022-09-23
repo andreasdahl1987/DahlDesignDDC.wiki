@@ -1,7 +1,12 @@
+# DDC
+
 Welcome this wiki page on DDC.
 
-This wiki replaces the .pdf manual I've had earlier, making it easier to post changes - as this project is always evolving. 
+This replaces the .pdf manual I've had earlier, making it easier to post changes - as this project is always evolving. 
 
-The pages to the right should hold all you need to get started! 
+The wiki is organized as a step-by-step guide to build and code your controller circuit. Start on page 1 and work you way through.
+
+
+## Additional resources
 
 A start-to-finish video example of how to build a controller with DDC will soon be avaliable for purchase at [my webpage.](https://www.dahldesign.eu/)
