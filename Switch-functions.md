@@ -1,4 +1,4 @@
-# Switch functions
+# Functions
 
 Every switch needs a function to work. There are simple and more complex functions for different kinds of switches available. The way these functions work:
 
@@ -40,4 +40,28 @@ This is a function for the pushbutton on a 7-way switch (funky switch). It wants
 All of the switch functions are found in the various .ino files, somewhat categorized after type of switches they support. Not all switches are supported, there are bound to be some switches that mechanically work differently than what is currently supported; in that case contact me and we'll figure it out. 
 
 While you could go look for functions in the .ino files, it might be hard to see what they do unless you have some experience with coding. This library will list all the functions, what they do and how to use them. 
+
+# Library
+
+## Pushbutton
+
+### Simple pushbutton
+
+`void pushButton(int row, int col)`
+
+A simple, momentary pushbutton. The buttonnumer is the one you set in your matrix setup.
+
+### Toggle button
+
+`void pushButtonL(int row, int col)`
+
+The button will become a latching button, so hitting it once will turn it on, hitting again will turn it off.
+
+### Button with modes
+
+`void pushButtonM(int row, int col, int fieldPlacement)`
+
+Pushbutton that can swap between being momentary (mode 0) and latching (mode 1).
+
+See [here](
 
