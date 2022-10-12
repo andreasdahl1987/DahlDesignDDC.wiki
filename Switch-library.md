@@ -37,7 +37,7 @@ This is a function for the pushbutton on a 7-way switch (funky switch). It wants
 
 `funkyPush(2, 5, 1, 2, 4, 5);`
 
-All of the switch functions are found in the various .ino files, somewhat categorized after type of switches they support. Not all switches are supported, there are bound to be some switches that I mechanically work differently than what is currently supported; in that case contact me and we'll figure it out. 
+All of the switch functions are found in the various .ino files, somewhat categorized after type of switches they support. Not all switches are supported, there are bound to be some switches that mechanically work differently than what is currently supported; in that case contact me and we'll figure it out. 
 
 While you could go look for functions in the .ino files, it might be hard to see what they do unless you have some experience with coding. This library will list all the functions, what they do and how to use them. 
 
