@@ -41,6 +41,8 @@ All of the switch functions are found in the various .ino files, somewhat catego
 
 While you could go look for functions in the .ino files, it might be hard to see what they do unless you have some experience with coding. This library will list all the functions, what they do and how to use them. 
 
+Many of the switch functions ask for a `fieldPlacement`, see [here](https://github.com/andreasdahl1987/DahlDesignDDC/wiki/5.-Coding-advanced) for the use of field placement and switch modes. 
+
 # Library
 
 ## Pushbutton
@@ -63,5 +65,9 @@ The button will become a latching button, so hitting it once will turn it on, hi
 
 Pushbutton that can swap between being momentary (mode 0) and latching (mode 1).
 
-See [here](
+_Project requirements: Function button_
+
+## Function buttons
+
+Function buttons are buttons that do unique things and/or work in combination with other switches. Most of these work as normal momentary pushbuttons when not used in combinations. For instance, the modifier button is used to change the modes of other switches; by holding this button while pressing switches that you want to change the mode on. However, when used on its own, the modifier button works as a normal momentary pushbutton and can be bound to anything in-game. 
 
