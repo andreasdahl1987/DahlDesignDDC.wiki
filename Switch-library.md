@@ -35,7 +35,7 @@ Have a look at a different function:
 
 This is a function for the pushbutton on a 7-way switch (funky switch). It wants to know the row and column number for the pushbutton, as well as the column number for all the directional pushbuttons. Here you can see why there are some rules to follow when constructing the matrix; the function only asks for one row value. It assumes all of these buttons have the same row number. Example:
 
-`funkyPush(2, 5, 1, 2, 3, 4);`
+`funkyPush(2, 5, 1, 3, 4, 5);`
 
 All of the switch functions are found in the various .ino files, somewhat categorized after type of switches they support. Not all switches are supported, there are bound to be some switches that I mechanically work differently than what is currently supported; in that case contact me and we'll figure it out. 
 
