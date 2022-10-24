@@ -41,7 +41,7 @@ All of the switch functions are found in the various .ino files, somewhat catego
 
 While you could go look for functions in the .ino files, it might be hard to see what they do unless you have some experience with coding. This library will list all the functions, what they do and how to use them. 
 
-Many of the switch functions ask for a `fieldPlacement`, see [here](https://github.com/andreasdahl1987/DahlDesignDDC/wiki/5.-Coding-advanced) for the use of field placement and switch modes. 
+Many of the switch functions ask for a `fieldPlacement`, see [here](https://github.com/andreasdahl1987/DahlDesignDDC/wiki/5.-Advanced-features) for the use of field placement and switch modes. 
 
 # Library
 
